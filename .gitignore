@@ -1,0 +1,5 @@
+# assembler listings
+*.LST
+*.lst
+# personal notes
+book_rules_ch1-8.md
